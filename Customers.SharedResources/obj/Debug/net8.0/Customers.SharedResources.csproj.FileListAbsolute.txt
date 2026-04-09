@@ -1,0 +1,12 @@
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\bin\Debug\net8.0\Customers.SharedResources.deps.json
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\bin\Debug\net8.0\Customers.SharedResources.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\bin\Debug\net8.0\Customers.SharedResources.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\refint\Customers.SharedResources.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\ref\Customers.SharedResources.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.SharedResources\obj\Debug\net8.0\Customers.SharedResources.csproj.AssemblyReference.cache

@@ -1,0 +1,6 @@
+@Customers.PresentationLayer_HostAddress = http://localhost:5107
+
+GET {{Customers.PresentationLayer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

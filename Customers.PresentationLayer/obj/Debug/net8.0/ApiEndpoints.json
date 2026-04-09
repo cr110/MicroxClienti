@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Customers.PresentationLayer.Controllers.CustomersController",
+    "Method": "GetCustomers",
+    "RelativePath": "api/Customers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Customers.PresentationLayer.Controllers.CustomersController",
+    "Method": "GetCustomerByEmail",
+    "RelativePath": "api/Customers/searchCustomerByEmail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

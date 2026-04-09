@@ -1,0 +1,17 @@
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.BusinessLogicLayer.deps.json
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.BusinessLogicLayer.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.SharedResources.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.DataAccessLayer.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\bin\Debug\net8.0\Customers.SharedResources.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.csproj.AssemblyReference.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customer.9DC80397.Up2Date
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\refint\Customers.BusinessLogicLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\Customers.BusinessLogicLayer.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.BusinessLogicLayer\obj\Debug\net8.0\ref\Customers.BusinessLogicLayer.dll

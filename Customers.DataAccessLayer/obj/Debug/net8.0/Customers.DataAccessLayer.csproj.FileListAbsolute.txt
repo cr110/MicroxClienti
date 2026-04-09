@@ -1,0 +1,12 @@
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\bin\Debug\net8.0\Customers.DataAccessLayer.deps.json
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\bin\Debug\net8.0\Customers.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\bin\Debug\net8.0\Customers.DataAccessLayer.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.csproj.AssemblyReference.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.AssemblyInfoInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.AssemblyInfo.cs
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\refint\Customers.DataAccessLayer.dll
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\Customers.DataAccessLayer.pdb
+D:\Progetti-Personali\MicroxClienti\MicroxCienti\Customers.DataAccessLayer\obj\Debug\net8.0\ref\Customers.DataAccessLayer.dll
