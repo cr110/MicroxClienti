@@ -8,13 +8,11 @@ namespace Customers.SharedResources.DTOs
 {
     public class CustomerDto
     {
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
+        public string BusinessName { get; set; }
         public string Email { get; set; }
-        public CustomerDto(string f, string l, string e)
+        public CustomerDto(string b, string e)
         {
-            FirstName = f;
-            LastName = l;
+            BusinessName = b;
             Email = e;
         }
     }

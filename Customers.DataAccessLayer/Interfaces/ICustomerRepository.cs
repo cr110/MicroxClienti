@@ -11,9 +11,8 @@ namespace Customers.DataAccessLayer.Interfaces
     {
         // CRUD base
         Task<IEnumerable<Customer>> GetAllCustomersAsync();
-        Task<Customer> GetCustomerByIdAsync(Guid id);
-        Task<Customer> GetCustomerByEmailAsync(string email);
-        Task<Customer> AddCustomerAsync(Customer customer);
+        Task<string> TryToGetCustomerIdByEmailAsync(string email);
+        Task<string> AddCustomerAsync(Customer customer);
         Task<bool> UpdateCustomerAsync(Customer customer);
         Task<bool> DeleteCustomerAsync(Guid id);
     }

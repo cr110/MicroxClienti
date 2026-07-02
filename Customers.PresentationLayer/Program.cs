@@ -1,9 +1,12 @@
 using System.Text.Json.Serialization;
 using Customers.BusinessLogicLayer.ExtensionMethods;
+using Customers.PresentationLayer.Protos;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddGrpc();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddControllers()
     .AddJsonOptions(options =>
@@ -24,5 +27,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.MapControllers();
+
+app.MapGrpcService<Customers.PresentationLayer.Services.CustomerGrpcService>();
 
 app.Run();

@@ -3,76 +3,111 @@
   "WorkspaceRootPath": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jyarasca\\AppData\\Local\\Temp\\.vsdbgsrc\\d8933d8c84a635e1c37e9eb18c6bd032217008a8799fd62d3548cc8ad96b6005\\Task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\handlers\\getcustomerbyemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\handlers\\getcustomerbyemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\handlers\\getallcustomershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\handlers\\getallcustomershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\queries\\getcustomerbyemailquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\queries\\getcustomerbyemailquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\inputs\\emailinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\inputs\\emailinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\extentionmethods\\businesslogiclayerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\extentionmethods\\businesslogiclayerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\dtos\\customerbyemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\dtos\\customerbyemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\services\\customergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\services\\customergrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\customers.presentationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\customers.presentationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\customers.businesslogiclayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\customers.businesslogiclayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\handlers\\getallcustomershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\handlers\\getallcustomershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\queries\\getcustomeridbyemailquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\queries\\getcustomeridbyemailquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\queries\\getallcustomersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\protos\\customers.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\protos\\customers.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\context\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\context\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\dtos\\customerbyemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\dtos\\customerbyemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\inputs\\emailinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\inputs\\emailinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.sharedresources\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE5C151-CED7-40A5-8AA9-79737D7BC5A0}|Customers.SharedResources\\Customers.SharedResources.csproj|solutionrelative:customers.sharedresources\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\extentionmethods\\businesslogiclayerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\extentionmethods\\businesslogiclayerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\migrations\\20260417225304_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\migrations\\20260417225304_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\migrations\\20260417225304_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\migrations\\20260417225304_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.dataaccesslayer\\migrations\\customerdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009F57F2-E671-432C-8FA4-E754E15EE610}|Customers.DataAccessLayer\\Customers.DataAccessLayer.csproj|solutionrelative:customers.dataaccesslayer\\migrations\\customerdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.presentationlayer\\customers.presentationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C3253C9-DCC4-4BFB-9DB6-CB5D0048B80F}|Customers.PresentationLayer\\Customers.PresentationLayer.csproj|solutionrelative:customers.presentationlayer\\customers.presentationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|d:\\progetti-personali\\microxclienti\\microxcienti\\customers.businesslogiclayer\\customers.businesslogiclayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F44966D-15DE-41D8-84D4-9FFF2ED06EB0}|Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj|solutionrelative:customers.businesslogiclayer\\customers.businesslogiclayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -82,98 +117,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CustomersController.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Controllers\\CustomersController.cs",
-              "RelativeDocumentMoniker": "Customers.PresentationLayer\\Controllers\\CustomersController.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Controllers\\CustomersController.cs",
-              "RelativeToolTip": "Customers.PresentationLayer\\Controllers\\CustomersController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T17:43:35.21Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GetAllCustomersHandler.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
-              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
-              "RelativeToolTip": "Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAIwBkAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T16:11:46.688Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BusinessLogicLayerExtension.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
-              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
-              "RelativeToolTip": "Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBYAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T18:10:57.272Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetAllCustomersQuery.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
-              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
-              "RelativeToolTip": "Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAoAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T16:08:25.799Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GetCustomerByEmailQuery.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetCustomerByEmailQuery.cs",
-              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Queries\\GetCustomerByEmailQuery.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetCustomerByEmailQuery.cs",
-              "RelativeToolTip": "Customers.BusinessLogicLayer\\Queries\\GetCustomerByEmailQuery.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAsAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T12:15:15.298Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EmailInput.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\Inputs\\EmailInput.cs",
-              "RelativeDocumentMoniker": "Customers.SharedResources\\Inputs\\EmailInput.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\Inputs\\EmailInput.cs",
-              "RelativeToolTip": "Customers.SharedResources\\Inputs\\EmailInput.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T12:40:12.265Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -182,53 +127,205 @@
               "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Handlers\\GetCustomerByEmailHandler.cs",
               "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Handlers\\GetCustomerByEmailHandler.cs",
               "RelativeToolTip": "Customers.BusinessLogicLayer\\Handlers\\GetCustomerByEmailHandler.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAwwBoAAABaAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAA0wCYAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T12:25:36Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAApwA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T14:17:25.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Entities\\Customer.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vwoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:17:35.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Program.cs",
               "RelativeDocumentMoniker": "Customers.PresentationLayer\\Program.cs",
               "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Program.cs",
               "RelativeToolTip": "Customers.PresentationLayer\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-08T18:15:53.657Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AutoMapperProfile.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
-              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
-              "RelativeToolTip": "Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBUAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T17:59:31.475Z",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\appsettings.json",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.json",
+              "RelativeToolTip": "Customers.PresentationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-08T21:13:14.838Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ICustomerRepository.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
-              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
-              "RelativeToolTip": "Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwA4AAAAXAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Customers.PresentationLayer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T12:34:57.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerGrpcService.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Services\\CustomerGrpcService.cs",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\Services\\CustomerGrpcService.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Services\\CustomerGrpcService.cs",
+              "RelativeToolTip": "Customers.PresentationLayer\\Services\\CustomerGrpcService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T14:55:02.77Z",
+              "WhenOpened": "2026-04-13T13:52:51.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:56:18.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\jyarasca\\AppData\\Local\\Temp\\.vsdbgsrc\\d8933d8c84a635e1c37e9eb18c6bd032217008a8799fd62d3548cc8ad96b6005\\Task.cs",
+              "ToolTip": "C:\\Users\\jyarasca\\AppData\\Local\\Temp\\.vsdbgsrc\\d8933d8c84a635e1c37e9eb18c6bd032217008a8799fd62d3548cc8ad96b6005\\Task.cs",
+              "ViewState": "AgIAABQLAAAAAAAAAAAcwBsLAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T13:57:37.652Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
+              "Title": "GetAllCustomersHandler.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
+              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
+              "RelativeToolTip": "Customers.BusinessLogicLayer\\Handlers\\GetAllCustomersHandler.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:11:46.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetAllCustomersQuery.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
+              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
+              "RelativeToolTip": "Customers.BusinessLogicLayer\\Queries\\GetAllCustomersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIAwwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:08:25.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\appsettings.Development.json",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.Development.json",
+              "RelativeToolTip": "Customers.PresentationLayer\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-15T13:18:53.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "customers.proto",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Protos\\customers.proto",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\Protos\\customers.proto",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Protos\\customers.proto",
+              "RelativeToolTip": "Customers.PresentationLayer\\Protos\\customers.proto",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-04-17T14:09:29.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetCustomerIdByEmailQuery.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetCustomerIdByEmailQuery.cs",
+              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Queries\\GetCustomerIdByEmailQuery.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Queries\\GetCustomerIdByEmailQuery.cs",
+              "RelativeToolTip": "Customers.BusinessLogicLayer\\Queries\\GetCustomerIdByEmailQuery.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIAwwAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:15:15.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:55:02.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerDbContext.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:21:33.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "CustomerByEmailDto.cs",
               "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\DTOs\\CustomerByEmailDto.cs",
               "RelativeDocumentMoniker": "Customers.SharedResources\\DTOs\\CustomerByEmailDto.cs",
@@ -241,140 +338,124 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Customers.PresentationLayer\\Controllers\\CustomersController.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Customers.PresentationLayer\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvy8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:43:35.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmailInput.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\Inputs\\EmailInput.cs",
+              "RelativeDocumentMoniker": "Customers.SharedResources\\Inputs\\EmailInput.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\Inputs\\EmailInput.cs",
+              "RelativeToolTip": "Customers.SharedResources\\Inputs\\EmailInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:40:12.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "CustomerDto.cs",
               "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\DTOs\\CustomerDto.cs",
               "RelativeDocumentMoniker": "Customers.SharedResources\\DTOs\\CustomerDto.cs",
               "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.SharedResources\\DTOs\\CustomerDto.cs",
               "RelativeToolTip": "Customers.SharedResources\\DTOs\\CustomerDto.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAmwAsAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwA0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T18:02:49.143Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-08T18:02:49.143Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CustomerRepository.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
-              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
-              "RelativeToolTip": "Customers.DataAccessLayer\\Repository\\CustomerRepository.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 20,
+              "Title": "BusinessLogicLayerExtension.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
+              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
+              "RelativeToolTip": "Customers.BusinessLogicLayer\\ExtentionMethods\\BusinessLogicLayerExtension.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBwAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T14:56:18.734Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-08T18:10:57.272Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.json",
-              "RelativeDocumentMoniker": "Customers.PresentationLayer\\appsettings.json",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\appsettings.json",
-              "RelativeToolTip": "Customers.PresentationLayer\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-08T21:13:14.838Z",
-              "EditorCaption": ""
+              "DocumentIndex": 21,
+              "Title": "20260417225304_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:55:18.792Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Customers.PresentationLayer",
+              "DocumentIndex": 22,
+              "Title": "20260417225304_InitialCreate.Designer.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.Designer.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.Designer.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Migrations\\20260417225304_InitialCreate.Designer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA8wB4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:55:19.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Customers.DataAccessLayer\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T22:55:28.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Customers.PresentationLayer.csproj",
               "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Customers.PresentationLayer.csproj",
               "RelativeDocumentMoniker": "Customers.PresentationLayer\\Customers.PresentationLayer.csproj",
               "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.PresentationLayer\\Customers.PresentationLayer.csproj",
               "RelativeToolTip": "Customers.PresentationLayer\\Customers.PresentationLayer.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-08T15:07:04.838Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-08T15:07:04.838Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Customers.BusinessLogicLayer",
+              "DocumentIndex": 25,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
+              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
+              "RelativeToolTip": "Customers.BusinessLogicLayer\\Mapper\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:59:31.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Customers.BusinessLogicLayer.csproj",
               "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj",
               "RelativeDocumentMoniker": "Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj",
               "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj",
               "RelativeToolTip": "Customers.BusinessLogicLayer\\Customers.BusinessLogicLayer.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-08T19:34:36.067Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CustomerDbContext.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
-              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
-              "RelativeToolTip": "Customers.DataAccessLayer\\Context\\CustomerDbContext.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA8wBMAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T14:21:33.842Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Entities\\Customer.cs",
-              "RelativeDocumentMoniker": "Customers.DataAccessLayer\\Entities\\Customer.cs",
-              "ToolTip": "D:\\Progetti-Personali\\MicroxClienti\\MicroxCienti\\Customers.DataAccessLayer\\Entities\\Customer.cs",
-              "RelativeToolTip": "Customers.DataAccessLayer\\Entities\\Customer.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAYAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T14:17:35.548Z",
-              "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 449,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 449,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1179449537:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 449,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+              "WhenOpened": "2026-04-08T19:34:36.067Z"
             }
           ]
         }

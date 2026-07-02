@@ -24,17 +24,34 @@ namespace Customers.DataAccessLayer.Repository
         {
             return await _context.Customers.ToListAsync();
         }
-
-        public async Task<Customer> GetCustomerByIdAsync(Guid id)
+        
+        public async Task<string> TryToGetCustomerIdByEmailAsync(string email)
         {
-            return await _context.Customers.FirstOrDefaultAsync(c => c.Id == id);
+            string? customerId = "";
+            try
+            {
+                customerId = (await _context.Customers.FirstOrDefaultAsync(c => c.Email == email)).Id;
+                return customerId;
+            }
+            catch (NullReferenceException ex)
+            {
+                customerId = null;
+                return customerId;
+            }
         }
-
-        public async Task<Customer> AddCustomerAsync(Customer customer)
+        
+        public async Task<string> AddCustomerAsync(Customer customer)
         {
             _context.Customers.Add(customer);
-            await _context.SaveChangesAsync();
-            return customer;
+            try
+            {
+                await _context.SaveChangesAsync();
+                return customer.Id;
+            }
+            catch (Exception ex)
+            {
+                return null;
+            }
         }
 
         public async Task<bool> UpdateCustomerAsync(Customer customer)
@@ -53,11 +70,6 @@ namespace Customers.DataAccessLayer.Repository
             _context.Customers.Remove(customer);
             await _context.SaveChangesAsync();
             return true;
-        }
-
-        public async Task<Customer> GetCustomerByEmailAsync(string email)
-        {
-            return await _context.Customers.FirstOrDefaultAsync(c => c.Email == email);
         }
     }
 }

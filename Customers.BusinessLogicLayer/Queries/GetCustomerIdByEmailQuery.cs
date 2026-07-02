@@ -9,5 +9,5 @@ using MediatR;
 
 namespace Customers.BusinessLogicLayer.Queries
 {
-    public record GetCustomerByEmailQuery(string email) : IRequest<CustomerByEmailDto>;
+    public record GetCustomerIdByEmailQuery(string email, string businessName, string vatNumber, DateTime createdAt) : IRequest<string>;
 }

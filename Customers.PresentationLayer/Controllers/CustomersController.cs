@@ -34,7 +34,8 @@ namespace Customers.PresentationLayer.Controllers
         [HttpGet("searchCustomerByEmail")]
         public async Task<IActionResult> GetCustomerByEmail([FromQuery] string email)
         {
-            var query = new GetCustomerByEmailQuery(email);
+            /*
+            var query = new GetCustomerIdByEmailQuery(email);
             var customer = await _mediator.Send(query);
 
             if (customer == null)
@@ -42,7 +43,9 @@ namespace Customers.PresentationLayer.Controllers
                 return NotFound("Cliente Non trovato.");
             }
 
-            return Ok(customer);
+            return Ok(customer)
+            */;
+            return null;
         }
     }
 }

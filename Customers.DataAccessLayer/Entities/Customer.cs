@@ -8,11 +8,10 @@ namespace Customers.DataAccessLayer.Entities
 {
     public class Customer
     {
-        public Guid Id { get; set; }
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
-        public string Email { get; set; }
-        public DateTime DateOfBirth { get; set; }
-        public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
+        public string Id { get; set; }
+        public string BusinessName { get; set; } = string.Empty; // Ragione Sociale
+        public string VatNumber { get; set; } = string.Empty;    // Partita IVA
+        public string Email { get; set; } = string.Empty;
+        public DateTime CreatedAt { get; set; }
     }
 }

@@ -27,8 +27,7 @@ namespace Customers.BusinessLogicLayer.Handlers
         {  
             var customers = (await _customerRepository.GetAllCustomersAsync()).Select(c => new CustomerDto
             (
-                c.FirstName,
-                c.LastName,
+                c.BusinessName,
                 c.Email
             ));
             return customers;

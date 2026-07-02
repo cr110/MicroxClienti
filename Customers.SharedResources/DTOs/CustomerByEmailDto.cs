@@ -6,14 +6,12 @@ using System.Threading.Tasks;
 
 namespace Customers.SharedResources.DTOs
 {
-    public class CustomerByEmailDto
+    public class CustomerIdByEmailDto
     {
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
-        public CustomerByEmailDto(string f, string l)
+        public string Id { get; set; }
+        public CustomerIdByEmailDto(string id)
         {
-            FirstName = f;
-            LastName = l;
+            Id = id;
         }
     }
 }

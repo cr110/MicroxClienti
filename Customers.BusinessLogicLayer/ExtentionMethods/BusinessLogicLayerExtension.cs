@@ -20,7 +20,7 @@ namespace Customers.BusinessLogicLayer.ExtensionMethods
             services.AddMediatR(cfg =>
             {
                 cfg.RegisterServicesFromAssembly(typeof(GetAllCustomersQuery).Assembly);
-                cfg.RegisterServicesFromAssembly(typeof(GetCustomerByEmailQuery).Assembly);
+                cfg.RegisterServicesFromAssembly(typeof(GetCustomerIdByEmailQuery).Assembly);
             });
             services.AddDbContext<CustomerDbContext>(options =>
             {
